@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+.header {
+  text-align: center;
+  padding: 80px 20px;
+  animation: ehlel 1s ease-out;
+  color: white;
+}
+@keyframes ehlel {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.a3 {
+  background: #ff6b6b;
+  color: white;
+  display: inline-block;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  box-shadow: 2px 4px 0 black;
+}
+.a3:hover {
+  box-shadow: none;
+  transform: translate(1px, 1px);
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin: 60px 0;
+}
+@media (max-width: 768px) {
+  .section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+.b {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: dund 1s ease-out;
+  animation-fill-mode: both;
+}
+@keyframes dund {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  animation: icon1 2s infinite;
+}
+@keyframes icon1 {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  box-shadow: 2px 4px 0 black;
+  color: white;
+  background-color: aquamarine;
+}
+.btn:hover {
+  box-shadow: none;
+  transform: translate(1px, 1px);
+}
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+.btn4 {
+  display: inline-block;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  box-shadow: 2px 4px 0 black;
+  color: slateblue;
+  border: 2px solid slateblue;
+}
+.btn4:hover {
+  box-shadow: none;
+  transform: translate(1px, 1px);
+}
